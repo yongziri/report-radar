@@ -1,6 +1,6 @@
 {
-"updated_at": "2026-12-01T08:07:52+09:00",
-"count": 7689,
+"updated_at": "2026-12-01T19:20:05+09:00",
+"count": 7711,
 "latest_date": "2026-12-01",
 "brokers": [
 "BNK투자증권",
@@ -39,19 +39,19 @@
 "source_status": {
 "naver": {
 "last_date": "2026-12-01",
-"new_run": 2,
-"total": 4068
+"new_run": 17,
+"total": 4085
 },
 "hankyung": {
-"last_date": "2026-11-30",
-"new_run": 0,
-"total": 557,
-"fetched_last_date": "2026-11-30"
+"last_date": "2026-12-01",
+"new_run": 1,
+"total": 558,
+"fetched_last_date": "2026-12-01"
 },
 "kb": {
 "last_date": "2026-12-01",
-"new_run": 6,
-"total": 519
+"new_run": 3,
+"total": 522
 },
 "nh": {
 "last_date": "2026-11-30",
@@ -70,43 +70,44 @@
 "fetched_at": "2026-12-01T08:07:52+09:00",
 "fetched_last_date": "2026-11-30",
 "fetched_last_id": 570251,
-"tried_at": "2026-12-01T08:07:52+09:00"
+"tried_at": "2026-12-01T19:20:05+09:00",
+"error": "ConnectTimeout"
 },
 "im": {
 "last_date": "2026-12-01",
-"new_run": 4,
+"new_run": 0,
 "total": 34,
 "fetched_last_date": "2026-12-01",
-"tried_at": "2026-12-01T08:07:52+09:00"
+"tried_at": "2026-12-01T19:20:05+09:00"
 },
 "bnk": {
 "last_date": "2026-11-26",
 "new_run": 0,
 "total": 142,
 "fetched_last_date": "2026-11-26",
-"tried_at": "2026-12-01T08:07:52+09:00",
+"tried_at": "2026-12-01T19:20:05+09:00",
 "error": "ConnectTimeout"
 },
 "sangsangin": {
-"last_date": "2026-11-27",
-"new_run": 0,
-"total": 126,
-"fetched_last_date": "2026-11-27",
-"tried_at": "2026-12-01T08:07:52+09:00"
+"last_date": "2026-12-01",
+"new_run": 1,
+"total": 127,
+"fetched_last_date": "2026-12-01",
+"tried_at": "2026-12-01T19:20:05+09:00"
 }
 },
 "data_version": 2,
 "months": [
 {
 "month": "2026-12",
-"count": 8,
-"v": "7167a55d8e",
-"sv": "d9d5eb5c6a"
+"count": 30,
+"v": "64c7dac28c",
+"sv": "be3743723f"
 },
 {
 "month": "2026-11",
 "count": 3001,
-"v": "99cb38f507",
+"v": "d07e21e4c5",
 "sv": "a003154bd3"
 },
 {
@@ -134,9 +135,14 @@
 "sv": "8169ca76ca"
 }
 ],
-"prices_v": "7a6a1145f0",
-"perf_v": "6d41174307",
+"prices_v": "8a1356c154",
+"perf_v": "3c4a39e3cb",
 "industry_months": [
+{
+"month": "2026-12",
+"count": 39,
+"v": "3dba33b9bb"
+},
 {
 "month": "2026-11",
 "count": 927,
