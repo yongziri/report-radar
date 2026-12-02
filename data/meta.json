@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-03T04:24:09+09:00",
+"updated_at": "2026-12-03T07:24:27+09:00",
 "count": 7816,
 "latest_date": "2026-12-02",
 "brokers": [
@@ -70,21 +70,22 @@
 "fetched_at": "2026-12-03T02:11:24+09:00",
 "fetched_last_date": "2026-12-02",
 "fetched_last_id": 570370,
-"tried_at": "2026-12-03T02:11:24+09:00"
+"tried_at": "2026-12-03T07:24:27+09:00",
+"error": "ConnectTimeout"
 },
 "im": {
 "last_date": "2026-12-02",
 "new_run": 0,
 "total": 34,
 "fetched_last_date": "2026-12-02",
-"tried_at": "2026-12-03T04:24:09+09:00"
+"tried_at": "2026-12-03T07:24:27+09:00"
 },
 "bnk": {
 "last_date": "2026-11-30",
 "new_run": 0,
 "total": 144,
 "fetched_last_date": "2026-11-30",
-"tried_at": "2026-12-03T04:24:09+09:00",
+"tried_at": "2026-12-03T07:24:27+09:00",
 "error": "ConnectTimeout"
 },
 "sangsangin": {
@@ -92,7 +93,7 @@
 "new_run": 0,
 "total": 127,
 "fetched_last_date": "2026-12-01",
-"tried_at": "2026-12-03T04:24:09+09:00"
+"tried_at": "2026-12-03T07:24:27+09:00"
 }
 },
 "data_version": 2,
@@ -134,7 +135,7 @@
 "sv": "8169ca76ca"
 }
 ],
-"prices_v": "65fa678cfc",
+"prices_v": "c7f03677ae",
 "perf_v": "06aea1be6a",
 "industry_months": [
 {
