@@ -1,6 +1,6 @@
 {
-"updated_at": "2026-12-08T16:22:25+09:00",
-"count": 7960,
+"updated_at": "2026-12-08T18:11:11+09:00",
+"count": 7961,
 "latest_date": "2026-12-08",
 "brokers": [
 "BNK투자증권",
@@ -60,12 +60,12 @@
 },
 "kis": {
 "last_date": "2026-12-08",
-"new_run": 0,
-"total": 353
+"new_run": 1,
+"total": 354
 },
 "thinkpool": {
 "last_date": "2026-12-08",
-"new_run": 13,
+"new_run": 0,
 "total": 1664,
 "fetched_at": "2026-12-08T16:22:25+09:00",
 "fetched_last_date": "2026-12-08",
@@ -77,14 +77,14 @@
 "new_run": 0,
 "total": 34,
 "fetched_last_date": "2026-12-07",
-"tried_at": "2026-12-08T16:22:25+09:00"
+"tried_at": "2026-12-08T18:11:11+09:00"
 },
 "bnk": {
 "last_date": "2026-12-07",
 "new_run": 0,
 "total": 147,
 "fetched_last_date": "2026-12-07",
-"tried_at": "2026-12-08T16:22:25+09:00",
+"tried_at": "2026-12-08T18:11:11+09:00",
 "error": "ConnectTimeout"
 },
 "sangsangin": {
@@ -92,16 +92,16 @@
 "new_run": 0,
 "total": 133,
 "fetched_last_date": "2026-12-07",
-"tried_at": "2026-12-08T16:22:25+09:00"
+"tried_at": "2026-12-08T18:11:11+09:00"
 }
 },
 "data_version": 2,
 "months": [
 {
 "month": "2026-12",
-"count": 270,
-"v": "d1b656020d",
-"sv": "257114f3cb"
+"count": 271,
+"v": "693d6b59f1",
+"sv": "9873f0c207"
 },
 {
 "month": "2026-11",
@@ -134,7 +134,7 @@
 "sv": "8169ca76ca"
 }
 ],
-"prices_v": "fe07b21e39",
+"prices_v": "9b59ff6ebf",
 "perf_v": "055ca1e9f4",
 "industry_months": [
 {
