@@ -1,6 +1,6 @@
 {
-"updated_at": "2026-12-17T15:53:20+09:00",
-"count": 8311,
+"updated_at": "2026-12-17T22:58:52+09:00",
+"count": 8313,
 "latest_date": "2026-12-17",
 "brokers": [
 "BNK투자증권",
@@ -65,67 +65,66 @@
 },
 "thinkpool": {
 "last_date": "2026-12-17",
-"new_run": 0,
-"total": 1794,
-"fetched_at": "2026-12-17T10:59:57+09:00",
+"new_run": 1,
+"total": 1795,
+"fetched_at": "2026-12-17T22:58:52+09:00",
 "fetched_last_date": "2026-12-17",
-"fetched_last_id": 570789,
-"tried_at": "2026-12-17T15:53:20+09:00",
-"error": "ConnectTimeout"
+"fetched_last_id": 570791,
+"tried_at": "2026-12-17T22:58:52+09:00"
 },
 "im": {
 "last_date": "2026-12-17",
 "new_run": 0,
 "total": 37,
 "fetched_last_date": "2026-12-17",
-"tried_at": "2026-12-17T15:53:20+09:00"
+"tried_at": "2026-12-17T22:58:52+09:00"
 },
 "bnk": {
 "last_date": "2026-12-16",
 "new_run": 0,
 "total": 151,
 "fetched_last_date": "2026-12-16",
-"tried_at": "2026-12-17T15:53:20+09:00",
+"tried_at": "2026-12-17T22:58:52+09:00",
 "error": "ConnectTimeout"
 },
 "sangsangin": {
-"last_date": "2026-12-16",
-"new_run": 0,
-"total": 136,
-"fetched_last_date": "2026-12-16",
-"tried_at": "2026-12-17T15:53:20+09:00"
+"last_date": "2026-12-17",
+"new_run": 1,
+"total": 137,
+"fetched_last_date": "2026-12-17",
+"tried_at": "2026-12-17T22:58:52+09:00"
 }
 },
 "data_version": 2,
 "months": [
 {
 "month": "2026-12",
-"count": 621,
-"v": "3c2823fb20",
-"sv": "ef1724227e"
+"count": 623,
+"v": "acabb47719",
+"sv": "1d8d0f2553"
 },
 {
 "month": "2026-11",
 "count": 3010,
-"v": "acd3bb9077",
+"v": "f18b26024f",
 "sv": "bcd1e099bd"
 },
 {
 "month": "2026-10",
 "count": 1837,
-"v": "7df4b3b32c",
+"v": "ce4197a135",
 "sv": "48e7d682cd"
 },
 {
 "month": "2026-09",
 "count": 637,
-"v": "48cea44577",
+"v": "d47d34996d",
 "sv": "270df9f9a7"
 },
 {
 "month": "2026-08",
 "count": 1514,
-"v": "651c13d781",
+"v": "10e1ce97e5",
 "sv": "81767a83fa"
 },
 {
@@ -135,8 +134,8 @@
 "sv": "8169ca76ca"
 }
 ],
-"prices_v": "709fb34f05",
-"perf_v": "48c235f3c3",
+"prices_v": "a774344a48",
+"perf_v": "96852d5467",
 "industry_months": [
 {
 "month": "2026-12",
