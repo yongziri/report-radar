@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-25T16:25:05+09:00",
+"updated_at":"2026-12-27T23:40:00+09:00",
 "items":{
 "bnk:84982":{"paw":38050,"max":41850,"min":30750,"hit":null},
 "bnk:84983":{"paw":9190,"max":11780,"min":8060,"hit":null},
@@ -147,6 +147,7 @@
 "bnk:85659":{"paw":55600,"max":57500,"min":52800,"hit":null},
 "bnk:85668":{"paw":706000,"max":743000,"min":684000,"hit":null},
 "bnk:85730":{"paw":120500,"max":127100,"min":120000,"hit":null},
+"bnk:85774":{"paw":3510,"max":null,"min":null,"hit":null},
 "hankyung:651070":{"paw":22650,"max":22750,"min":13530,"hit":null},
 "hankyung:651071":{"paw":30000,"max":59000,"min":18230,"hit":null},
 "hankyung:651081":{"paw":22650,"max":22750,"min":13530,"hit":null},
@@ -6946,7 +6947,6 @@
 "thinkpool:570896":{"paw":65100,"max":66700,"min":64900,"hit":null},
 "thinkpool:570898":{"paw":435000,"max":436500,"min":423750,"hit":null},
 "thinkpool:570917":{"paw":82400,"max":null,"min":null,"hit":null},
-"thinkpool:570920":{"paw":29600,"max":null,"min":null,"hit":null},
-"thinkpool:570923":{"paw":3510,"max":null,"min":null,"hit":null}
+"thinkpool:570920":{"paw":29600,"max":null,"min":null,"hit":null}
 }
 }
