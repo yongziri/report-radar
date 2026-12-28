@@ -1,7 +1,7 @@
 {
-"updated_at": "2026-12-27T23:46:41+09:00",
-"count": 8491,
-"latest_date": "2026-12-24",
+"updated_at": "2026-12-28T10:53:30+09:00",
+"count": 8510,
+"latest_date": "2026-12-28",
 "brokers": [
 "BNK투자증권",
 "DB증권",
@@ -38,15 +38,15 @@
 ],
 "source_status": {
 "naver": {
-"last_date": "2026-12-24",
-"new_run": 0,
-"total": 4398
+"last_date": "2026-12-28",
+"new_run": 13,
+"total": 4411
 },
 "hankyung": {
-"last_date": "2026-12-24",
+"last_date": "2026-12-28",
 "new_run": 0,
 "total": 582,
-"fetched_last_date": "2026-12-24"
+"fetched_last_date": "2026-12-28"
 },
 "kb": {
 "last_date": "2026-12-17",
@@ -59,32 +59,32 @@
 "total": 384
 },
 "kis": {
-"last_date": "2026-12-24",
-"new_run": 0,
-"total": 389
+"last_date": "2026-12-28",
+"new_run": 1,
+"total": 390
 },
 "thinkpool": {
-"last_date": "2026-12-24",
-"new_run": 0,
-"total": 1859,
-"fetched_at": "2026-12-27T23:40:00+09:00",
-"fetched_last_date": "2026-12-24",
-"fetched_last_id": 570935,
-"tried_at": "2026-12-27T23:40:00+09:00"
+"last_date": "2026-12-28",
+"new_run": 5,
+"total": 1864,
+"fetched_at": "2026-12-28T10:53:30+09:00",
+"fetched_last_date": "2026-12-28",
+"fetched_last_id": 570952,
+"tried_at": "2026-12-28T10:53:30+09:00"
 },
 "im": {
-"last_date": "2026-12-24",
+"last_date": "2026-12-28",
 "new_run": 0,
 "total": 38,
-"fetched_last_date": "2026-12-24",
-"tried_at": "2026-12-27T23:46:41+09:00"
+"fetched_last_date": "2026-12-28",
+"tried_at": "2026-12-28T10:53:30+09:00"
 },
 "bnk": {
 "last_date": "2026-12-24",
 "new_run": 0,
 "total": 153,
 "fetched_last_date": "2026-12-24",
-"tried_at": "2026-12-27T23:46:41+09:00",
+"tried_at": "2026-12-28T10:53:30+09:00",
 "error": "ConnectTimeout"
 },
 "sangsangin": {
@@ -92,16 +92,16 @@
 "new_run": 0,
 "total": 140,
 "fetched_last_date": "2026-12-22",
-"tried_at": "2026-12-27T23:46:41+09:00"
+"tried_at": "2026-12-28T10:53:30+09:00"
 }
 },
 "data_version": 2,
 "months": [
 {
 "month": "2026-12",
-"count": 801,
-"v": "e2861c5730",
-"sv": "2b407cd110"
+"count": 820,
+"v": "1a2f22372f",
+"sv": "57cddabdf6"
 },
 {
 "month": "2026-11",
@@ -134,13 +134,13 @@
 "sv": "8169ca76ca"
 }
 ],
-"prices_v": "15ad030168",
+"prices_v": "7704cc956a",
 "perf_v": "9bd660decc",
 "industry_months": [
 {
 "month": "2026-12",
-"count": 610,
-"v": "67e2f4c1f2"
+"count": 648,
+"v": "73b91e8ea8"
 },
 {
 "month": "2026-11",
