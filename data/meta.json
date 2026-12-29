@@ -1,7 +1,7 @@
 {
-"updated_at": "2026-12-29T03:35:38+09:00",
-"count": 8512,
-"latest_date": "2026-12-28",
+"updated_at": "2026-12-29T13:06:04+09:00",
+"count": 8537,
+"latest_date": "2026-12-29",
 "brokers": [
 "BNK투자증권",
 "DB증권",
@@ -38,15 +38,15 @@
 ],
 "source_status": {
 "naver": {
-"last_date": "2026-12-28",
-"new_run": 0,
-"total": 4412
+"last_date": "2026-12-29",
+"new_run": 18,
+"total": 4430
 },
 "hankyung": {
-"last_date": "2026-12-28",
-"new_run": 0,
-"total": 582,
-"fetched_last_date": "2026-12-28"
+"last_date": "2026-12-29",
+"new_run": 7,
+"total": 589,
+"fetched_last_date": "2026-12-29"
 },
 "kb": {
 "last_date": "2026-12-17",
@@ -70,21 +70,22 @@
 "fetched_at": "2026-12-29T03:35:38+09:00",
 "fetched_last_date": "2026-12-28",
 "fetched_last_id": 570954,
-"tried_at": "2026-12-29T03:35:38+09:00"
+"tried_at": "2026-12-29T13:06:04+09:00",
+"error": "ConnectTimeout"
 },
 "im": {
-"last_date": "2026-12-28",
+"last_date": "2026-12-29",
 "new_run": 0,
 "total": 38,
-"fetched_last_date": "2026-12-28",
-"tried_at": "2026-12-29T03:35:38+09:00"
+"fetched_last_date": "2026-12-29",
+"tried_at": "2026-12-29T13:06:04+09:00"
 },
 "bnk": {
 "last_date": "2026-12-24",
 "new_run": 0,
 "total": 153,
 "fetched_last_date": "2026-12-24",
-"tried_at": "2026-12-29T03:35:38+09:00",
+"tried_at": "2026-12-29T13:06:04+09:00",
 "error": "ConnectTimeout"
 },
 "sangsangin": {
@@ -92,16 +93,16 @@
 "new_run": 0,
 "total": 140,
 "fetched_last_date": "2026-12-22",
-"tried_at": "2026-12-29T03:35:38+09:00"
+"tried_at": "2026-12-29T13:06:04+09:00"
 }
 },
 "data_version": 2,
 "months": [
 {
 "month": "2026-12",
-"count": 822,
-"v": "760285982d",
-"sv": "bab3ab963f"
+"count": 847,
+"v": "8039b9e8af",
+"sv": "a7a6cde0cb"
 },
 {
 "month": "2026-11",
@@ -134,13 +135,13 @@
 "sv": "8169ca76ca"
 }
 ],
-"prices_v": "9fa9479d60",
-"perf_v": "129cb5696e",
+"prices_v": "e276c97516",
+"perf_v": "3e84d42a5f",
 "industry_months": [
 {
 "month": "2026-12",
-"count": 649,
-"v": "0c3206b444"
+"count": 672,
+"v": "bafe3ade02"
 },
 {
 "month": "2026-11",
