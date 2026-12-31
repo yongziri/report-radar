@@ -1,5 +1,5 @@
 {
-"updated_at":"2026-12-31T13:31:35+09:00",
+"updated_at":"2026-12-31T16:42:44+09:00",
 "items":{
 "bnk:84982":{"paw":38050,"max":41850,"min":30750,"hit":null},
 "bnk:84983":{"paw":9190,"max":11780,"min":8060,"hit":null},
@@ -5014,6 +5014,12 @@
 "naver:98980":{"paw":198900,"max":null,"min":null,"hit":null},
 "naver:98981":{"paw":12470,"max":null,"min":null,"hit":null},
 "naver:98982":{"paw":237500,"max":null,"min":null,"hit":null},
+"naver:98983":{"paw":72800,"max":null,"min":null,"hit":null},
+"naver:98984":{"paw":16330,"max":null,"min":null,"hit":null},
+"naver:98985":{"paw":7970,"max":null,"min":null,"hit":null},
+"naver:98986":{"paw":15390,"max":null,"min":null,"hit":null},
+"naver:98987":{"paw":64700,"max":null,"min":null,"hit":null},
+"naver:98989":{"paw":32600,"max":null,"min":null,"hit":null},
 "nh:000000000000145391":{"paw":322000,"max":564000,"min":309000,"hit":null},
 "nh:000000000000145491":{"paw":177400,"max":234000,"min":173700,"hit":null},
 "nh:000000000000145948":{"paw":19130,"max":20000,"min":17100,"hit":null},
@@ -7005,7 +7011,6 @@
 "thinkpool:570975":{"paw":708000,"max":690000,"min":669000,"hit":null},
 "thinkpool:570980":{"paw":39750,"max":41450,"min":39900,"hit":null},
 "thinkpool:570996":{"paw":17000,"max":null,"min":null,"hit":null},
-"thinkpool:570998":{"paw":33750,"max":null,"min":null,"hit":null},
 "thinkpool:571000":{"paw":40250,"max":null,"min":null,"hit":null}
 }
 }
